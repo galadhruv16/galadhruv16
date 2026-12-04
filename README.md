@@ -1,8 +1,6 @@
 <div align="center">
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:0f766e,100:06b6d4&height=190&section=header&text=Dhruv%20Gala&fontSize=44&fontColor=fafafa&animation=fadeIn&fontAlignY=38&desc=Software%20%26%20AI%20Engineer&descAlignY=62&descSize=18" alt="Dhruv Gala Header" width="100%" />
-
+ 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1100&color=10B981&center=true&vCenter=true&width=520&lines=Software+%26+AI+Engineer;Data+Analytics+%26+Process+Improvement+%40+Kone+Elevators;Full-Stack+Systems+%E2%80%A2+RAG+Pipelines+%E2%80%A2+Media+Engines" alt="Typing SVG" />
   </a>
